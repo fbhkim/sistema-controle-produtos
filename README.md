@@ -52,7 +52,7 @@ Sistema web fullstack desenvolvido em Django para controle de produtos com auten
 
 ### 1. Clone o repositório
 ```bash
-git clone https://github.com/seu-usuario/controle-produtos.git
+git clone https://github.com/fbhkim/controle-produtos.git
 cd controle-produtos
 ```
 
@@ -157,4 +157,3 @@ Formulários acessíveis com validação em tempo real.
 # Verifique o retorno JSON
 ```
 
-## 🏗️ Estrutura do Projeto
